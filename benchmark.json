@@ -35,9 +35,9 @@
     "runs/2026-09-02-radeon-680m-win11.json"
   ],
   "fleetRuns": [
+    "runs/2026-12-26-radeon-680m-win11.json",
     "runs/2026-12-22-radeon-680m-win11.json",
     "runs/2026-12-18-radeon-680m-win11.json",
-    "runs/2026-12-12-radeon-680m-win11.json",
-    "runs/2026-12-05-radeon-680m-win11.json"
+    "runs/2026-12-12-radeon-680m-win11.json"
   ]
 }
