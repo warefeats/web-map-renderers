@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "bench": "bun run src/run.ts",
     "smoke": "bun run src/run.ts --smoke",
@@ -15,15 +15,15 @@
   },
   "devDependencies": {
     "@mapbox/vector-tile": "3.0.0",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "@types/pngjs": "6.0.5",
     "mapbox-gl": "1.13.3",
     "maplibre-gl-5": "npm:maplibre-gl@5.24.2",
     "maplibre-gl-6": "npm:maplibre-gl@6.23.1",
-    "pbf": "5.2.0",
+    "pbf": "5.2.1",
     "pixelmatch": "8.0.0",
-    "playwright": "1.65.1",
+    "playwright": "1.66.1",
     "pngjs": "7.0.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
